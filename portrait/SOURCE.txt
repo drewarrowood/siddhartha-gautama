@@ -1,0 +1,7 @@
+Persona: Siddhartha Gautama
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 1698541
+SHA-256: 044d11900fac2fdd596d692dd998105d6e010802aac8a31f08a05363f0f55bcb
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.

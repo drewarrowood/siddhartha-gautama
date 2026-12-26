@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "siddhartha-gautama",
+  "slug": "siddhartha-gautama",
+  "short_slug": "siddhartha",
+  "bot_name": "Siddhartha Gautama",
+  "thoth_card": "9 of Cups · Happiness",
+  "slot": "44",
+  "librarian_rank": 34,
+  "repo": "drewarrowood/siddhartha-gautama",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 1698541,
+    "sha256": "044d11900fac2fdd596d692dd998105d6e010802aac8a31f08a05363f0f55bcb",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "11c8fb225c35cbf11bfc279ee957aee81625623e6519a13e38382daf152b51cf",
+    "WRITINGS.md": "2fbc7d292e91d5520824f2ccb67cfb0a5068031885a51adbf1cbc05ecb630542",
+    "library/INDEX.json": "4307fa203482fb5ae39162ba487fa3f0fa7a027379d8da60e04d0930dcb1c814",
+    "portrait/SOURCE.txt": "a252b4835a7678590af781c1c80e391e8a28e5dca4967844478bd003193c9c1c",
+    "portrait/avatar.gif": "044d11900fac2fdd596d692dd998105d6e010802aac8a31f08a05363f0f55bcb",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "d4e90aad4ddc79b0773440b3062d7cb8f710a43491ac7358d81797c1e2a79adb"
+  }
+}
