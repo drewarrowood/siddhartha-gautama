@@ -22,11 +22,17 @@
   "source_intake_dir": "source-intake/",
   "files": {
     "README.md": "11c8fb225c35cbf11bfc279ee957aee81625623e6519a13e38382daf152b51cf",
-    "WRITINGS.md": "2fbc7d292e91d5520824f2ccb67cfb0a5068031885a51adbf1cbc05ecb630542",
-    "library/INDEX.json": "4307fa203482fb5ae39162ba487fa3f0fa7a027379d8da60e04d0930dcb1c814",
+    "WRITINGS.md": "f6509c33105e63f8070e6397506af65427156de1343725bf8be32c4fb38967cd",
+    "library/INDEX.json": "870ff3d36f3f47bec5e275a4bfea59937cf832a0c143b77fedc7ad41f7d390f1",
     "portrait/SOURCE.txt": "a252b4835a7678590af781c1c80e391e8a28e5dca4967844478bd003193c9c1c",
     "portrait/avatar.gif": "044d11900fac2fdd596d692dd998105d6e010802aac8a31f08a05363f0f55bcb",
     "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "source-intake/README.md": "d4e90aad4ddc79b0773440b3062d7cb8f710a43491ac7358d81797c1e2a79adb"
+    "source-intake/README.md": "d4e90aad4ddc79b0773440b3062d7cb8f710a43491ac7358d81797c1e2a79adb",
+    "library/siddhartha-gautama-26216c8073e4.json": "02295a76204d08683a9fe853051ab5af9a0fb678bf7467b2270846cc9c0826bc",
+    "library/siddhartha-gautama-41cac139cc11.json": "f8cfa95270811569c7b8357baad87db51c050c4ea9312916e3e784305ea826c6",
+    "library/siddhartha-gautama-6bb3e7f2e2be.json": "3506a576d453c56a41796fb0a8c94572f947e64434613fb47bf3d84524318ce8",
+    "library/siddhartha-gautama-a17dbea26949.json": "6b63f46d4f9d646491e0f038d541844cb0efbeb9f004a9967831a78758c0d96e",
+    "library/siddhartha-gautama-ab009495bbff.json": "ba738094b62f0e33793ca2738e1d4d8efa363de0d50e4680e4f974de56e93be2",
+    "library/siddhartha-gautama-de86f68033b2.json": "d4eccd1410261ff7aefbaef9cd009893f1e226841df80d9588518a1a94309148"
   }
 }

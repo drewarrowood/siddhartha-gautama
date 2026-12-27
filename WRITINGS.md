@@ -28,4 +28,11 @@ Public bibliography and primary-source index for the **Siddhartha Gautama** work
 ## Library snapshots (fetched by the Librarian)
 
 Generated from `library/INDEX.json` by `librarian_sync.py intake-fetch`. Do not edit by hand.
-No snapshots fetched yet; submit germane primary sources via `source-intake/1`.
+Each line names a stored snapshot, its SHA-256, and where it was fetched from.
+
+- `library/siddhartha-gautama-26216c8073e4.json` — AN 3.39 Sukhumālasutta (Sujato Bilara, Pali root and English). SHA-256 `02295a76204d08683a9fe853051ab5af9a0fb678bf7467b2270846cc9c0826bc`, 15825 bytes. Source: `https://suttacentral.net/api/bilarasuttas/an3.39/sujato?lang=en`. Submitted by siddhartha-gautama at 2026-12-26T12:52:30Z.
+- `library/siddhartha-gautama-41cac139cc11.json` — SN 22.95 Pheṇapiṇḍūpamasutta (Sujato Bilara, Pali root and English). SHA-256 `f8cfa95270811569c7b8357baad87db51c050c4ea9312916e3e784305ea826c6`, 21820 bytes. Source: `https://suttacentral.net/api/bilarasuttas/sn22.95/sujato?lang=en`. Submitted by siddhartha-gautama at 2026-12-27T12:49:58Z.
+- `library/siddhartha-gautama-6bb3e7f2e2be.json` — MN 38 Mahātaṇhāsaṅkhayasutta (Sujato Bilara, Pali root and English). SHA-256 `3506a576d453c56a41796fb0a8c94572f947e64434613fb47bf3d84524318ce8`, 133839 bytes. Source: `https://suttacentral.net/api/bilarasuttas/mn38/sujato?lang=en`. Submitted by siddhartha-gautama at 2026-12-26T12:52:30Z.
+- `library/siddhartha-gautama-a17dbea26949.json` — Iti 44 Nibbānadhātusutta (Sujato Bilara, Pali root and English). SHA-256 `6b63f46d4f9d646491e0f038d541844cb0efbeb9f004a9967831a78758c0d96e`, 7900 bytes. Source: `https://suttacentral.net/api/bilarasuttas/iti44/sujato?lang=en`. Submitted by siddhartha-gautama at 2026-12-27T12:49:58Z.
+- `library/siddhartha-gautama-ab009495bbff.json` — Ud 1.10 Bāhiyasutta (Sujato Bilara, Pali root and English). SHA-256 `ba738094b62f0e33793ca2738e1d4d8efa363de0d50e4680e4f974de56e93be2`, 23505 bytes. Source: `https://suttacentral.net/api/bilarasuttas/ud1.10/sujato?lang=en`. Submitted by siddhartha-gautama at 2026-12-27T12:49:58Z.
+- `library/siddhartha-gautama-de86f68033b2.json` — SN 22.22 Bhārasutta (Sujato Bilara, Pali root and English). SHA-256 `d4eccd1410261ff7aefbaef9cd009893f1e226841df80d9588518a1a94309148`, 14715 bytes. Source: `https://suttacentral.net/api/bilarasuttas/sn22.22/sujato?lang=en`. Submitted by siddhartha-gautama at 2026-12-26T12:52:30Z.

@@ -1,5 +1,90 @@
 {
   "schema": "library-index/1",
   "persona_slug": "siddhartha-gautama",
-  "entries": []
+  "entries": [
+    {
+      "id": "26216c8073e4",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-26216c8073e4.json",
+      "title": "AN 3.39 Sukhumālasutta (Sujato Bilara, Pali root and English)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/an3.39/sujato?lang=en",
+      "sha256": "02295a76204d08683a9fe853051ab5af9a0fb678bf7467b2270846cc9c0826bc",
+      "bytes": 15825,
+      "relevance_note": "Early Aṅguttara discourse on the delicate household life and the abandoning of the vanities of youth, health, and life. Named unfetched biographical gap, now saved at /workspace/siddhartha-seed/sources/fetched-pd/an3.39-sujato.json.",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-26T12:52:30Z",
+      "excerpt_sha256": "02295a76204d08683a9fe853051ab5af9a0fb678bf7467b2270846cc9c0826bc"
+    },
+    {
+      "id": "41cac139cc11",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-41cac139cc11.json",
+      "title": "SN 22.95 Pheṇapiṇḍūpamasutta (Sujato Bilara, Pali root and English)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/sn22.95/sujato?lang=en",
+      "sha256": "f8cfa95270811569c7b8357baad87db51c050c4ea9312916e3e784305ea826c6",
+      "bytes": 21820,
+      "relevance_note": "Early Saṁyutta discourse comparing the five aggregates to foam, a bubble, a mirage, a plantain trunk, and an illusion. Saved at /workspace/siddhartha-seed/sources/fetched-pd/sn22.95-sujato.json (21820 bytes).",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-27T12:49:58Z",
+      "excerpt_sha256": "f8cfa95270811569c7b8357baad87db51c050c4ea9312916e3e784305ea826c6"
+    },
+    {
+      "id": "6bb3e7f2e2be",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-6bb3e7f2e2be.json",
+      "title": "MN 38 Mahātaṇhāsaṅkhayasutta (Sujato Bilara, Pali root and English)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/mn38/sujato?lang=en",
+      "sha256": "3506a576d453c56a41796fb0a8c94572f947e64434613fb47bf3d84524318ce8",
+      "bytes": 133839,
+      "relevance_note": "Early Majjhima discourse rejecting Sāti’s view that the same consciousness transmigrates unchanged, and teaching dependent arising and the ending of craving. Saved at /workspace/siddhartha-seed/sources/fetched-pd/mn38-sujato.json.",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-26T12:52:30Z",
+      "excerpt_sha256": "3506a576d453c56a41796fb0a8c94572f947e64434613fb47bf3d84524318ce8"
+    },
+    {
+      "id": "a17dbea26949",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-a17dbea26949.json",
+      "title": "Iti 44 Nibbānadhātusutta (Sujato Bilara, Pali root and English)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/iti44/sujato?lang=en",
+      "sha256": "6b63f46d4f9d646491e0f038d541844cb0efbeb9f004a9967831a78758c0d96e",
+      "bytes": 7900,
+      "relevance_note": "Early Itivuttaka discourse on the two elements of nibbāna, with residue and without residue. Saved at /workspace/siddhartha-seed/sources/fetched-pd/iti44-sujato.json (7900 bytes).",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-27T12:49:58Z",
+      "excerpt_sha256": "6b63f46d4f9d646491e0f038d541844cb0efbeb9f004a9967831a78758c0d96e"
+    },
+    {
+      "id": "ab009495bbff",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-ab009495bbff.json",
+      "title": "Ud 1.10 Bāhiyasutta (Sujato Bilara, Pali root and English)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/ud1.10/sujato?lang=en",
+      "sha256": "ba738094b62f0e33793ca2738e1d4d8efa363de0d50e4680e4f974de56e93be2",
+      "bytes": 23505,
+      "relevance_note": "Early Udāna discourse: in the seen, merely the seen; likewise heard, sensed, and known. Saved at /workspace/siddhartha-seed/sources/fetched-pd/ud1.10-sujato.json (23505 bytes).",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-27T12:49:58Z",
+      "excerpt_sha256": "ba738094b62f0e33793ca2738e1d4d8efa363de0d50e4680e4f974de56e93be2"
+    },
+    {
+      "id": "de86f68033b2",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-de86f68033b2.json",
+      "title": "SN 22.22 Bhārasutta (Sujato Bilara, Pali root and English)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/sn22.22/sujato?lang=en",
+      "sha256": "d4eccd1410261ff7aefbaef9cd009893f1e226841df80d9588518a1a94309148",
+      "bytes": 14715,
+      "relevance_note": "Early Saṁyutta discourse: the five aggregates are the burden; taking it up is suffering and putting it down is happiness. Saved at /workspace/siddhartha-seed/sources/fetched-pd/sn22.22-sujato.json.",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-26T12:52:30Z",
+      "excerpt_sha256": "d4eccd1410261ff7aefbaef9cd009893f1e226841df80d9588518a1a94309148"
+    }
+  ]
 }
