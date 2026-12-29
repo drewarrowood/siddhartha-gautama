@@ -30,6 +30,19 @@
       "excerpt_sha256": "02295a76204d08683a9fe853051ab5af9a0fb678bf7467b2270846cc9c0826bc"
     },
     {
+      "id": "3e5bfddaaa30",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-3e5bfddaaa30.json",
+      "title": "SN 12.2 Vibhaṅgasutta (Sujato, SuttaCentral Bilara CC0)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/sn12.2/sujato?lang=en",
+      "sha256": "2c0f1ac5278636f3af9c68794f57fda2366163b3c155afc9b07d9e22097a7580",
+      "bytes": 31078,
+      "relevance_note": "Early Pali root and English translation analyzing the twelve links of dependent origination and their cessation, pulled 2026-12-28 into the Siddhartha primary shelf.",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-28T12:52:27Z"
+    },
+    {
       "id": "41cac139cc11",
       "persona_slug": "siddhartha-gautama",
       "card_slot": "44",
