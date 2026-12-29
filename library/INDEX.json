@@ -3,6 +3,19 @@
   "persona_slug": "siddhartha-gautama",
   "entries": [
     {
+      "id": "207e0ef44cfb",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-207e0ef44cfb.json",
+      "title": "Thig 1.1 Aññatarātherīgāthā (Sujato, SuttaCentral Bilara CC0)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/thig1.1/sujato?lang=en",
+      "sha256": "d6b42e4d95c2f6ee3c044b40b4c0aa8aedf4817d0fd239f153ad520f865df32d",
+      "bytes": 2068,
+      "relevance_note": "First Therīgāthā text on the Siddhartha primary shelf, pulled 2026-12-28: an unnamed senior nun whose desire has been quelled.",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-28T12:52:27Z"
+    },
+    {
       "id": "26216c8073e4",
       "persona_slug": "siddhartha-gautama",
       "card_slot": "44",
