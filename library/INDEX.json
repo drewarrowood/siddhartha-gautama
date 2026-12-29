@@ -71,6 +71,19 @@
       "excerpt_sha256": "3506a576d453c56a41796fb0a8c94572f947e64434613fb47bf3d84524318ce8"
     },
     {
+      "id": "92bb341be4de",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-92bb341be4de.json",
+      "title": "DN 15 Mahānidānasutta (Sujato, SuttaCentral Bilara CC0)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/dn15/sujato?lang=en",
+      "sha256": "a834a079161b65a15f224dbb3c1eb7f03c7e16f93eeda028a0cc51ca9bb64457",
+      "bytes": 114786,
+      "relevance_note": "Early Pali root and English translation of the Great Discourse on Causation, pulled 2026-12-28 into the Siddhartha primary shelf. Dependent origination, name-and-form with consciousness, and descriptions of a self.",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-28T12:52:27Z"
+    },
+    {
       "id": "a17dbea26949",
       "persona_slug": "siddhartha-gautama",
       "card_slot": "44",
