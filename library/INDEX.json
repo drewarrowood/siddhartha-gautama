@@ -57,6 +57,20 @@
       "excerpt_sha256": "f8cfa95270811569c7b8357baad87db51c050c4ea9312916e3e784305ea826c6"
     },
     {
+      "id": "45559f502803",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-45559f502803.json",
+      "title": "MN 2 Sabbasavasutta (Sujato, SuttaCentral Bilara CC0)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/mn2/sujato?lang=en",
+      "sha256": "51e765bbd1e4d86099ae9daff861224b23cc06352d919dfdda3a201b031590e5",
+      "bytes": 53242,
+      "relevance_note": "Early Majjhima discourse on ending the defilements through knowing rational and irrational attention, and on seven ways of giving defilements up.",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-29T12:57:10Z",
+      "excerpt_sha256": "51e765bbd1e4d86099ae9daff861224b23cc06352d919dfdda3a201b031590e5"
+    },
+    {
       "id": "6bb3e7f2e2be",
       "persona_slug": "siddhartha-gautama",
       "card_slot": "44",
@@ -69,6 +83,20 @@
       "submitted_by": "siddhartha-gautama",
       "submitted_at": "2026-12-26T12:52:30Z",
       "excerpt_sha256": "3506a576d453c56a41796fb0a8c94572f947e64434613fb47bf3d84524318ce8"
+    },
+    {
+      "id": "7382d7464a72",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-7382d7464a72.json",
+      "title": "SN 35.23 Sabbasutta (Sujato, SuttaCentral Bilara CC0)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/sn35.23/sujato?lang=en",
+      "sha256": "76808df36c5ee1b2b54c157bb0f241de5960db2a67bf08d25c7663f53db890f4",
+      "bytes": 4577,
+      "relevance_note": "Early Samyutta discourse defining the all as the six sense bases and their objects, and rejecting any claim to posit another all beyond them.",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-29T12:57:10Z",
+      "excerpt_sha256": "76808df36c5ee1b2b54c157bb0f241de5960db2a67bf08d25c7663f53db890f4"
     },
     {
       "id": "92bb341be4de",
@@ -110,6 +138,20 @@
       "submitted_by": "siddhartha-gautama",
       "submitted_at": "2026-12-27T12:49:58Z",
       "excerpt_sha256": "ba738094b62f0e33793ca2738e1d4d8efa363de0d50e4680e4f974de56e93be2"
+    },
+    {
+      "id": "bac6c166c647",
+      "persona_slug": "siddhartha-gautama",
+      "card_slot": "44",
+      "path": "library/siddhartha-gautama-bac6c166c647.json",
+      "title": "Thag 1.1 Subhutittheragatha (Sujato, SuttaCentral Bilara CC0)",
+      "source_url": "https://suttacentral.net/api/bilarasuttas/thag1.1/sujato?lang=en",
+      "sha256": "ab3e6551f5b8d7ef57f1e21364edb699b2dd77465338f1be5b56b2a2fdfa895d",
+      "bytes": 6470,
+      "relevance_note": "Early Theragatha root text and English translation, first Theragatha file on the Siddhartha primary shelf. Subhuti verse on the roofed hut, composed and freed mind, and ardent dwelling.",
+      "submitted_by": "siddhartha-gautama",
+      "submitted_at": "2026-12-29T12:57:10Z",
+      "excerpt_sha256": "ab3e6551f5b8d7ef57f1e21364edb699b2dd77465338f1be5b56b2a2fdfa895d"
     },
     {
       "id": "de86f68033b2",
